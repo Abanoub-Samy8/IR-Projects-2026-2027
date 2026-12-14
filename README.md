@@ -2,14 +2,106 @@
 
 Welcome to the **Information Retrieval Student Projects** repository!
 
-This repository showcases projects developed by students as part of their Information Retrieval (IR) coursework. It aims to provide a collaborative space where students can publish their work, demonstrate their practical skills, and share their implementations of Information Retrieval concepts and techniques.
+## 📚 Course Content
 
-## 🎯 Repository Objectives
+This course introduces the fundamental concepts, techniques, and tools used to build modern Information Retrieval (IR) systems, from traditional keyword-based search to modern semantic search approaches.
 
-- Apply theoretical Information Retrieval concepts to practical problems.
-- Develop search engines and document retrieval systems.
-- Explore different indexing, searching, and ranking techniques.
-- Develop semantic search engines using vector databases.
+The course covers the following topics:
+
+### 1. Web Crawling
+- Understanding web crawling and its role in Information Retrieval.
+- Extracting content from web pages.
+- Building a basic web crawler.
+- Collecting and preparing documents for indexing.
+
+### 2. Text Preprocessing
+- **Tokenization:** Splitting text into individual tokens (words or terms).
+- **Stop Words Removal:** Removing common words that contribute little to retrieval effectiveness.
+- **Stemming:** Reducing words to their root forms using:
+  - Porter Stemmer
+  - Snowball Stemmer
+  - Lancaster Stemmer
+- **Lemmatization:** Reducing words to their dictionary base forms using:
+  - NLTK
+  - spaCy
+
+### 3. Document Representation
+- Understanding terms and documents.
+- Building a Term-Document Matrix.
+- Representing documents using numerical vectors.
+- Understanding document-term relationships.
+
+### 4. Inverted Index
+- Understanding the inverted index data structure.
+- Building an inverted index.
+- Mapping terms to the documents in which they appear.
+- Using inverted indexes to improve search efficiency.
+
+### 5. TF-IDF (Term Frequency–Inverse Document Frequency)
+- Understanding Term Frequency (TF).
+- Understanding Inverse Document Frequency (IDF).
+- Calculating TF-IDF weights.
+- Representing documents and queries using TF-IDF vectors.
+
+### 6. Cosine Similarity
+- Understanding vector similarity.
+- Calculating cosine similarity between query and document vectors.
+- Ranking documents according to their relevance to a query.
+- Implementing a basic keyword-based search engine.
+
+### 7. Semantic Search Using Sentence Transformers
+- Understanding the difference between keyword-based search and semantic search.
+- Introduction to text embeddings.
+- Generating sentence and document embeddings using Sentence Transformers.
+- Performing semantic similarity search.
+- Exploring pretrained embedding models.
+
+### 8. Vector Databases – ChromaDB
+- Introduction to vector databases.
+- Storing and managing document embeddings.
+- Creating collections and adding documents.
+- Performing similarity searches using ChromaDB.
+- Building a semantic search system using a vector database.
+
+### 9. Information Retrieval System Evaluation
+- Understanding the importance of evaluating retrieval systems.
+- Precision and Recall.
+- F1-Score.
+- Mean Average Precision (MAP).
+- Mean Reciprocal Rank (MRR).
+- Normalized Discounted Cumulative Gain (NDCG).
+- Comparing traditional keyword-based and semantic retrieval approaches.
+
+---
+
+### 🛠️ Technologies and Tools
+
+Students will gain practical experience with the following technologies:
+
+- **Python:** Main programming language.
+- **NLTK:** Text preprocessing and stemming.
+- **spaCy:** Linguistic processing and lemmatization.
+- **Scikit-learn:** TF-IDF and similarity calculations.
+- **Sentence Transformers:** Generating semantic embeddings.
+- **ChromaDB:** Vector storage and similarity search.
+- **BeautifulSoup:** Web scraping and content extraction.
+
+### 🎓 Expected Learning Outcomes
+
+By the end of this course, students should be able to:
+
+1. Collect and preprocess textual data from different sources.
+2. Implement classical text processing and normalization techniques.
+3. Represent documents using term-based numerical representations.
+4. Build an inverted index for efficient document retrieval.
+5. Implement a keyword-based search engine using TF-IDF and cosine similarity.
+6. Develop semantic search systems using sentence embeddings.
+7. Store and retrieve vector embeddings using ChromaDB.
+8. Evaluate and compare Information Retrieval systems using standard evaluation metrics.
+
+### 💡 Final Project
+
+Students are expected to apply the concepts covered in this course to develop an Information Retrieval project. Projects should demonstrate practical implementation, proper documentation, and an understanding of the underlying retrieval techniques.
 
 ## 📂 Repository Structure
 
