@@ -1,6 +1,4 @@
-# Information Retrieval (IR) Student Projects
-
-Welcome to the **Information Retrieval Student Projects** repository!
+# Information Retrieval (IR) Course Projects
 
 ## 📚 Course Content
  
