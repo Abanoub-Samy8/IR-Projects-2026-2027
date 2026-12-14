@@ -3,7 +3,7 @@
 Welcome to the **Information Retrieval Student Projects** repository!
 
 ## 📚 Course Content
-
+ 
 This course introduces the fundamental concepts, techniques, and tools used to build modern Information Retrieval (IR) systems, from traditional keyword-based search to modern semantic search approaches.
 
 The course covers the following topics:
