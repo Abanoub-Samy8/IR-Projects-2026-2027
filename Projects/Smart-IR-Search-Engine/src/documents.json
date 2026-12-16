@@ -1,0 +1,662 @@
+[
+  {
+    "doc_id": 1,
+    "url": "https://ir-course.edu/page_1.html",
+    "title": "Information Retrieval Basics - Part 1 (Article #1)",
+    "content": "Information retrieval systems find relevant unstructured text documents from large collections using indexing and ranking models. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 1, students learn how information retrieval basics improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 2,
+    "url": "https://ir-course.edu/page_2.html",
+    "title": "Inverted Index Data Structure - Part 1 (Article #2)",
+    "content": "An inverted index maps every unique term to a posting list of document IDs and term frequencies for fast search. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 1, students learn how inverted index data structure improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 3,
+    "url": "https://ir-course.edu/page_6.html",
+    "title": "Web Crawling Architecture - Part 1 (Article #6)",
+    "content": "A web crawler starts from seed URLs, uses a FIFO queue for Breadth-First Search, and parses links from HTML pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 1, students learn how web crawling architecture improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 4,
+    "url": "https://ir-course.edu/page_13.html",
+    "title": "Inverted Index Data Structure - Part 2 (Article #13)",
+    "content": "An inverted index maps every unique term to a posting list of document IDs and term frequencies for fast search. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 2, students learn how inverted index data structure improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 5,
+    "url": "https://ir-course.edu/page_3.html",
+    "title": "TF-IDF Weighting Scheme - Part 1 (Article #3)",
+    "content": "TF-IDF assigns higher weights to terms that appear frequently in a document but rarely across the entire corpus. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 1, students learn how tf-idf weighting scheme improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 6,
+    "url": "https://ir-course.edu/page_7.html",
+    "title": "Text Preprocessing Pipeline - Part 1 (Article #7)",
+    "content": "Text preprocessing includes tokenization, case folding, stop words removal, and Porter stemming to normalize words. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 1, students learn how text preprocessing pipeline improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 7,
+    "url": "https://ir-course.edu/page_14.html",
+    "title": "TF-IDF Weighting Scheme - Part 2 (Article #14)",
+    "content": "TF-IDF assigns higher weights to terms that appear frequently in a document but rarely across the entire corpus. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 2, students learn how tf-idf weighting scheme improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 8,
+    "url": "https://ir-course.edu/page_11.html",
+    "title": "Boolean Retrieval Model - Part 1 (Article #11)",
+    "content": "Boolean retrieval combines posting lists using AND, OR, and NOT operators to return exact matching documents. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 1, students learn how boolean retrieval model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 9,
+    "url": "https://ir-course.edu/page_18.html",
+    "title": "Text Preprocessing Pipeline - Part 2 (Article #18)",
+    "content": "Text preprocessing includes tokenization, case folding, stop words removal, and Porter stemming to normalize words. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 2, students learn how text preprocessing pipeline improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 10,
+    "url": "https://ir-course.edu/page_25.html",
+    "title": "TF-IDF Weighting Scheme - Part 3 (Article #25)",
+    "content": "TF-IDF assigns higher weights to terms that appear frequently in a document but rarely across the entire corpus. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 3, students learn how tf-idf weighting scheme improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 11,
+    "url": "https://ir-course.edu/page_4.html",
+    "title": "Cosine Similarity Ranking - Part 1 (Article #4)",
+    "content": "Cosine similarity measures the cosine of the angle between a query vector and a document vector in vector space. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 1, students learn how cosine similarity ranking improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 12,
+    "url": "https://ir-course.edu/page_8.html",
+    "title": "Evaluation Metrics MAP and MRR - Part 1 (Article #8)",
+    "content": "Search engines are evaluated using Precision, Recall, Precision at K, Mean Average Precision, and Mean Reciprocal Rank. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 1, students learn how evaluation metrics map and mrr improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 13,
+    "url": "https://ir-course.edu/page_15.html",
+    "title": "Cosine Similarity Ranking - Part 2 (Article #15)",
+    "content": "Cosine similarity measures the cosine of the angle between a query vector and a document vector in vector space. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 2, students learn how cosine similarity ranking improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 14,
+    "url": "https://ir-course.edu/page_12.html",
+    "title": "Information Retrieval Basics - Part 2 (Article #12)",
+    "content": "Information retrieval systems find relevant unstructured text documents from large collections using indexing and ranking models. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 2, students learn how information retrieval basics improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 15,
+    "url": "https://ir-course.edu/page_19.html",
+    "title": "Evaluation Metrics MAP and MRR - Part 2 (Article #19)",
+    "content": "Search engines are evaluated using Precision, Recall, Precision at K, Mean Average Precision, and Mean Reciprocal Rank. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 2, students learn how evaluation metrics map and mrr improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 16,
+    "url": "https://ir-course.edu/page_26.html",
+    "title": "Cosine Similarity Ranking - Part 3 (Article #26)",
+    "content": "Cosine similarity measures the cosine of the angle between a query vector and a document vector in vector space. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 3, students learn how cosine similarity ranking improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 17,
+    "url": "https://ir-course.edu/page_16.html",
+    "title": "BM25 Probabilistic Model - Part 2 (Article #16)",
+    "content": "Okapi BM25 improves TF-IDF by adding term frequency saturation and document length normalization. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 2, students learn how bm25 probabilistic model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 18,
+    "url": "https://ir-course.edu/page_23.html",
+    "title": "Information Retrieval Basics - Part 3 (Article #23)",
+    "content": "Information retrieval systems find relevant unstructured text documents from large collections using indexing and ranking models. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 3, students learn how information retrieval basics improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 19,
+    "url": "https://ir-course.edu/page_30.html",
+    "title": "Evaluation Metrics MAP and MRR - Part 3 (Article #30)",
+    "content": "Search engines are evaluated using Precision, Recall, Precision at K, Mean Average Precision, and Mean Reciprocal Rank. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 3, students learn how evaluation metrics map and mrr improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 20,
+    "url": "https://ir-course.edu/page_37.html",
+    "title": "Cosine Similarity Ranking - Part 4 (Article #37)",
+    "content": "Cosine similarity measures the cosine of the angle between a query vector and a document vector in vector space. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 4, students learn how cosine similarity ranking improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 21,
+    "url": "https://ir-course.edu/page_5.html",
+    "title": "BM25 Probabilistic Model - Part 1 (Article #5)",
+    "content": "Okapi BM25 improves TF-IDF by adding term frequency saturation and document length normalization. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 1, students learn how bm25 probabilistic model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 22,
+    "url": "https://ir-course.edu/page_9.html",
+    "title": "PageRank Link Analysis - Part 1 (Article #9)",
+    "content": "PageRank treats hyperlinks as votes of confidence to compute query-independent authority scores for web pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 1, students learn how pagerank link analysis improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 23,
+    "url": "https://ir-course.edu/page_20.html",
+    "title": "PageRank Link Analysis - Part 2 (Article #20)",
+    "content": "PageRank treats hyperlinks as votes of confidence to compute query-independent authority scores for web pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 2, students learn how pagerank link analysis improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 24,
+    "url": "https://ir-course.edu/page_27.html",
+    "title": "BM25 Probabilistic Model - Part 3 (Article #27)",
+    "content": "Okapi BM25 improves TF-IDF by adding term frequency saturation and document length normalization. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 3, students learn how bm25 probabilistic model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 25,
+    "url": "https://ir-course.edu/page_17.html",
+    "title": "Web Crawling Architecture - Part 2 (Article #17)",
+    "content": "A web crawler starts from seed URLs, uses a FIFO queue for Breadth-First Search, and parses links from HTML pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 2, students learn how web crawling architecture improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 26,
+    "url": "https://ir-course.edu/page_24.html",
+    "title": "Inverted Index Data Structure - Part 3 (Article #24)",
+    "content": "An inverted index maps every unique term to a posting list of document IDs and term frequencies for fast search. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 3, students learn how inverted index data structure improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 27,
+    "url": "https://ir-course.edu/page_31.html",
+    "title": "PageRank Link Analysis - Part 3 (Article #31)",
+    "content": "PageRank treats hyperlinks as votes of confidence to compute query-independent authority scores for web pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 3, students learn how pagerank link analysis improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 28,
+    "url": "https://ir-course.edu/page_38.html",
+    "title": "BM25 Probabilistic Model - Part 4 (Article #38)",
+    "content": "Okapi BM25 improves TF-IDF by adding term frequency saturation and document length normalization. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 4, students learn how bm25 probabilistic model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 29,
+    "url": "https://ir-course.edu/page_21.html",
+    "title": "Vector Databases and Semantic Search - Part 2 (Article #21)",
+    "content": "Semantic search uses dense embeddings and cosine similarity to retrieve documents based on meaning rather than exact keywords. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 2, students learn how vector databases and semantic search improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 30,
+    "url": "https://ir-course.edu/page_28.html",
+    "title": "Web Crawling Architecture - Part 3 (Article #28)",
+    "content": "A web crawler starts from seed URLs, uses a FIFO queue for Breadth-First Search, and parses links from HTML pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 3, students learn how web crawling architecture improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 31,
+    "url": "https://ir-course.edu/page_35.html",
+    "title": "Inverted Index Data Structure - Part 4 (Article #35)",
+    "content": "An inverted index maps every unique term to a posting list of document IDs and term frequencies for fast search. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 4, students learn how inverted index data structure improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 32,
+    "url": "https://ir-course.edu/page_42.html",
+    "title": "PageRank Link Analysis - Part 4 (Article #42)",
+    "content": "PageRank treats hyperlinks as votes of confidence to compute query-independent authority scores for web pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 4, students learn how pagerank link analysis improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 33,
+    "url": "https://ir-course.edu/page_49.html",
+    "title": "BM25 Probabilistic Model - Part 5 (Article #49)",
+    "content": "Okapi BM25 improves TF-IDF by adding term frequency saturation and document length normalization. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 5, students learn how bm25 probabilistic model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 34,
+    "url": "https://ir-course.edu/page_10.html",
+    "title": "Vector Databases and Semantic Search - Part 1 (Article #10)",
+    "content": "Semantic search uses dense embeddings and cosine similarity to retrieve documents based on meaning rather than exact keywords. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 1, students learn how vector databases and semantic search improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 35,
+    "url": "https://ir-course.edu/page_32.html",
+    "title": "Vector Databases and Semantic Search - Part 3 (Article #32)",
+    "content": "Semantic search uses dense embeddings and cosine similarity to retrieve documents based on meaning rather than exact keywords. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 3, students learn how vector databases and semantic search improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 36,
+    "url": "https://ir-course.edu/page_39.html",
+    "title": "Web Crawling Architecture - Part 4 (Article #39)",
+    "content": "A web crawler starts from seed URLs, uses a FIFO queue for Breadth-First Search, and parses links from HTML pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 4, students learn how web crawling architecture improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 37,
+    "url": "https://ir-course.edu/page_22.html",
+    "title": "Boolean Retrieval Model - Part 2 (Article #22)",
+    "content": "Boolean retrieval combines posting lists using AND, OR, and NOT operators to return exact matching documents. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 2, students learn how boolean retrieval model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 38,
+    "url": "https://ir-course.edu/page_29.html",
+    "title": "Text Preprocessing Pipeline - Part 3 (Article #29)",
+    "content": "Text preprocessing includes tokenization, case folding, stop words removal, and Porter stemming to normalize words. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 3, students learn how text preprocessing pipeline improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 39,
+    "url": "https://ir-course.edu/page_36.html",
+    "title": "TF-IDF Weighting Scheme - Part 4 (Article #36)",
+    "content": "TF-IDF assigns higher weights to terms that appear frequently in a document but rarely across the entire corpus. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 4, students learn how tf-idf weighting scheme improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 40,
+    "url": "https://ir-course.edu/page_43.html",
+    "title": "Vector Databases and Semantic Search - Part 4 (Article #43)",
+    "content": "Semantic search uses dense embeddings and cosine similarity to retrieve documents based on meaning rather than exact keywords. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 4, students learn how vector databases and semantic search improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 41,
+    "url": "https://ir-course.edu/page_50.html",
+    "title": "Web Crawling Architecture - Part 5 (Article #50)",
+    "content": "A web crawler starts from seed URLs, uses a FIFO queue for Breadth-First Search, and parses links from HTML pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 5, students learn how web crawling architecture improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 42,
+    "url": "https://ir-course.edu/page_33.html",
+    "title": "Boolean Retrieval Model - Part 3 (Article #33)",
+    "content": "Boolean retrieval combines posting lists using AND, OR, and NOT operators to return exact matching documents. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 3, students learn how boolean retrieval model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 43,
+    "url": "https://ir-course.edu/page_40.html",
+    "title": "Text Preprocessing Pipeline - Part 4 (Article #40)",
+    "content": "Text preprocessing includes tokenization, case folding, stop words removal, and Porter stemming to normalize words. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 4, students learn how text preprocessing pipeline improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 44,
+    "url": "https://ir-course.edu/page_47.html",
+    "title": "TF-IDF Weighting Scheme - Part 5 (Article #47)",
+    "content": "TF-IDF assigns higher weights to terms that appear frequently in a document but rarely across the entire corpus. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 5, students learn how tf-idf weighting scheme improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 45,
+    "url": "https://ir-course.edu/page_54.html",
+    "title": "Vector Databases and Semantic Search - Part 5 (Article #54)",
+    "content": "Semantic search uses dense embeddings and cosine similarity to retrieve documents based on meaning rather than exact keywords. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 5, students learn how vector databases and semantic search improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 46,
+    "url": "https://ir-course.edu/page_61.html",
+    "title": "Web Crawling Architecture - Part 6 (Article #61)",
+    "content": "A web crawler starts from seed URLs, uses a FIFO queue for Breadth-First Search, and parses links from HTML pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 6, students learn how web crawling architecture improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 47,
+    "url": "https://ir-course.edu/page_44.html",
+    "title": "Boolean Retrieval Model - Part 4 (Article #44)",
+    "content": "Boolean retrieval combines posting lists using AND, OR, and NOT operators to return exact matching documents. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 4, students learn how boolean retrieval model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 48,
+    "url": "https://ir-course.edu/page_51.html",
+    "title": "Text Preprocessing Pipeline - Part 5 (Article #51)",
+    "content": "Text preprocessing includes tokenization, case folding, stop words removal, and Porter stemming to normalize words. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 5, students learn how text preprocessing pipeline improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 49,
+    "url": "https://ir-course.edu/page_34.html",
+    "title": "Information Retrieval Basics - Part 4 (Article #34)",
+    "content": "Information retrieval systems find relevant unstructured text documents from large collections using indexing and ranking models. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 4, students learn how information retrieval basics improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 50,
+    "url": "https://ir-course.edu/page_41.html",
+    "title": "Evaluation Metrics MAP and MRR - Part 4 (Article #41)",
+    "content": "Search engines are evaluated using Precision, Recall, Precision at K, Mean Average Precision, and Mean Reciprocal Rank. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 4, students learn how evaluation metrics map and mrr improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 51,
+    "url": "https://ir-course.edu/page_48.html",
+    "title": "Cosine Similarity Ranking - Part 5 (Article #48)",
+    "content": "Cosine similarity measures the cosine of the angle between a query vector and a document vector in vector space. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 5, students learn how cosine similarity ranking improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 52,
+    "url": "https://ir-course.edu/page_55.html",
+    "title": "Boolean Retrieval Model - Part 5 (Article #55)",
+    "content": "Boolean retrieval combines posting lists using AND, OR, and NOT operators to return exact matching documents. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 5, students learn how boolean retrieval model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 53,
+    "url": "https://ir-course.edu/page_62.html",
+    "title": "Text Preprocessing Pipeline - Part 6 (Article #62)",
+    "content": "Text preprocessing includes tokenization, case folding, stop words removal, and Porter stemming to normalize words. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 6, students learn how text preprocessing pipeline improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 54,
+    "url": "https://ir-course.edu/page_45.html",
+    "title": "Information Retrieval Basics - Part 5 (Article #45)",
+    "content": "Information retrieval systems find relevant unstructured text documents from large collections using indexing and ranking models. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 5, students learn how information retrieval basics improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 55,
+    "url": "https://ir-course.edu/page_52.html",
+    "title": "Evaluation Metrics MAP and MRR - Part 5 (Article #52)",
+    "content": "Search engines are evaluated using Precision, Recall, Precision at K, Mean Average Precision, and Mean Reciprocal Rank. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 5, students learn how evaluation metrics map and mrr improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 56,
+    "url": "https://ir-course.edu/page_59.html",
+    "title": "Cosine Similarity Ranking - Part 6 (Article #59)",
+    "content": "Cosine similarity measures the cosine of the angle between a query vector and a document vector in vector space. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 6, students learn how cosine similarity ranking improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 57,
+    "url": "https://ir-course.edu/page_66.html",
+    "title": "Boolean Retrieval Model - Part 6 (Article #66)",
+    "content": "Boolean retrieval combines posting lists using AND, OR, and NOT operators to return exact matching documents. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 6, students learn how boolean retrieval model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 58,
+    "url": "https://ir-course.edu/page_73.html",
+    "title": "Text Preprocessing Pipeline - Part 7 (Article #73)",
+    "content": "Text preprocessing includes tokenization, case folding, stop words removal, and Porter stemming to normalize words. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 7, students learn how text preprocessing pipeline improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 59,
+    "url": "https://ir-course.edu/page_56.html",
+    "title": "Information Retrieval Basics - Part 6 (Article #56)",
+    "content": "Information retrieval systems find relevant unstructured text documents from large collections using indexing and ranking models. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 6, students learn how information retrieval basics improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 60,
+    "url": "https://ir-course.edu/page_63.html",
+    "title": "Evaluation Metrics MAP and MRR - Part 6 (Article #63)",
+    "content": "Search engines are evaluated using Precision, Recall, Precision at K, Mean Average Precision, and Mean Reciprocal Rank. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 6, students learn how evaluation metrics map and mrr improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 61,
+    "url": "https://ir-course.edu/page_46.html",
+    "title": "Inverted Index Data Structure - Part 5 (Article #46)",
+    "content": "An inverted index maps every unique term to a posting list of document IDs and term frequencies for fast search. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 5, students learn how inverted index data structure improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 62,
+    "url": "https://ir-course.edu/page_53.html",
+    "title": "PageRank Link Analysis - Part 5 (Article #53)",
+    "content": "PageRank treats hyperlinks as votes of confidence to compute query-independent authority scores for web pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 5, students learn how pagerank link analysis improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 63,
+    "url": "https://ir-course.edu/page_60.html",
+    "title": "BM25 Probabilistic Model - Part 6 (Article #60)",
+    "content": "Okapi BM25 improves TF-IDF by adding term frequency saturation and document length normalization. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 6, students learn how bm25 probabilistic model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 64,
+    "url": "https://ir-course.edu/page_67.html",
+    "title": "Information Retrieval Basics - Part 7 (Article #67)",
+    "content": "Information retrieval systems find relevant unstructured text documents from large collections using indexing and ranking models. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 7, students learn how information retrieval basics improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 65,
+    "url": "https://ir-course.edu/page_74.html",
+    "title": "Evaluation Metrics MAP and MRR - Part 7 (Article #74)",
+    "content": "Search engines are evaluated using Precision, Recall, Precision at K, Mean Average Precision, and Mean Reciprocal Rank. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 7, students learn how evaluation metrics map and mrr improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 66,
+    "url": "https://ir-course.edu/page_57.html",
+    "title": "Inverted Index Data Structure - Part 6 (Article #57)",
+    "content": "An inverted index maps every unique term to a posting list of document IDs and term frequencies for fast search. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 6, students learn how inverted index data structure improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 67,
+    "url": "https://ir-course.edu/page_64.html",
+    "title": "PageRank Link Analysis - Part 6 (Article #64)",
+    "content": "PageRank treats hyperlinks as votes of confidence to compute query-independent authority scores for web pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 6, students learn how pagerank link analysis improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 68,
+    "url": "https://ir-course.edu/page_71.html",
+    "title": "BM25 Probabilistic Model - Part 7 (Article #71)",
+    "content": "Okapi BM25 improves TF-IDF by adding term frequency saturation and document length normalization. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 7, students learn how bm25 probabilistic model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 69,
+    "url": "https://ir-course.edu/page_78.html",
+    "title": "Information Retrieval Basics - Part 8 (Article #78)",
+    "content": "Information retrieval systems find relevant unstructured text documents from large collections using indexing and ranking models. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 8, students learn how information retrieval basics improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 70,
+    "url": "https://ir-course.edu/page_85.html",
+    "title": "Evaluation Metrics MAP and MRR - Part 8 (Article #85)",
+    "content": "Search engines are evaluated using Precision, Recall, Precision at K, Mean Average Precision, and Mean Reciprocal Rank. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 8, students learn how evaluation metrics map and mrr improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 71,
+    "url": "https://ir-course.edu/page_68.html",
+    "title": "Inverted Index Data Structure - Part 7 (Article #68)",
+    "content": "An inverted index maps every unique term to a posting list of document IDs and term frequencies for fast search. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 7, students learn how inverted index data structure improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 72,
+    "url": "https://ir-course.edu/page_75.html",
+    "title": "PageRank Link Analysis - Part 7 (Article #75)",
+    "content": "PageRank treats hyperlinks as votes of confidence to compute query-independent authority scores for web pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 7, students learn how pagerank link analysis improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 73,
+    "url": "https://ir-course.edu/page_58.html",
+    "title": "TF-IDF Weighting Scheme - Part 6 (Article #58)",
+    "content": "TF-IDF assigns higher weights to terms that appear frequently in a document but rarely across the entire corpus. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 6, students learn how tf-idf weighting scheme improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 74,
+    "url": "https://ir-course.edu/page_65.html",
+    "title": "Vector Databases and Semantic Search - Part 6 (Article #65)",
+    "content": "Semantic search uses dense embeddings and cosine similarity to retrieve documents based on meaning rather than exact keywords. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 6, students learn how vector databases and semantic search improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 75,
+    "url": "https://ir-course.edu/page_72.html",
+    "title": "Web Crawling Architecture - Part 7 (Article #72)",
+    "content": "A web crawler starts from seed URLs, uses a FIFO queue for Breadth-First Search, and parses links from HTML pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 7, students learn how web crawling architecture improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 76,
+    "url": "https://ir-course.edu/page_79.html",
+    "title": "Inverted Index Data Structure - Part 8 (Article #79)",
+    "content": "An inverted index maps every unique term to a posting list of document IDs and term frequencies for fast search. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 8, students learn how inverted index data structure improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 77,
+    "url": "https://ir-course.edu/page_86.html",
+    "title": "PageRank Link Analysis - Part 8 (Article #86)",
+    "content": "PageRank treats hyperlinks as votes of confidence to compute query-independent authority scores for web pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 8, students learn how pagerank link analysis improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 78,
+    "url": "https://ir-course.edu/page_69.html",
+    "title": "TF-IDF Weighting Scheme - Part 7 (Article #69)",
+    "content": "TF-IDF assigns higher weights to terms that appear frequently in a document but rarely across the entire corpus. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 7, students learn how tf-idf weighting scheme improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 79,
+    "url": "https://ir-course.edu/page_76.html",
+    "title": "Vector Databases and Semantic Search - Part 7 (Article #76)",
+    "content": "Semantic search uses dense embeddings and cosine similarity to retrieve documents based on meaning rather than exact keywords. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 7, students learn how vector databases and semantic search improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 80,
+    "url": "https://ir-course.edu/page_83.html",
+    "title": "Web Crawling Architecture - Part 8 (Article #83)",
+    "content": "A web crawler starts from seed URLs, uses a FIFO queue for Breadth-First Search, and parses links from HTML pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 8, students learn how web crawling architecture improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 81,
+    "url": "https://ir-course.edu/page_90.html",
+    "title": "Inverted Index Data Structure - Part 9 (Article #90)",
+    "content": "An inverted index maps every unique term to a posting list of document IDs and term frequencies for fast search. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 9, students learn how inverted index data structure improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 82,
+    "url": "https://ir-course.edu/page_97.html",
+    "title": "PageRank Link Analysis - Part 9 (Article #97)",
+    "content": "PageRank treats hyperlinks as votes of confidence to compute query-independent authority scores for web pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 9, students learn how pagerank link analysis improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 83,
+    "url": "https://ir-course.edu/page_80.html",
+    "title": "TF-IDF Weighting Scheme - Part 8 (Article #80)",
+    "content": "TF-IDF assigns higher weights to terms that appear frequently in a document but rarely across the entire corpus. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 8, students learn how tf-idf weighting scheme improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 84,
+    "url": "https://ir-course.edu/page_87.html",
+    "title": "Vector Databases and Semantic Search - Part 8 (Article #87)",
+    "content": "Semantic search uses dense embeddings and cosine similarity to retrieve documents based on meaning rather than exact keywords. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 8, students learn how vector databases and semantic search improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 85,
+    "url": "https://ir-course.edu/page_70.html",
+    "title": "Cosine Similarity Ranking - Part 7 (Article #70)",
+    "content": "Cosine similarity measures the cosine of the angle between a query vector and a document vector in vector space. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 7, students learn how cosine similarity ranking improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 86,
+    "url": "https://ir-course.edu/page_77.html",
+    "title": "Boolean Retrieval Model - Part 7 (Article #77)",
+    "content": "Boolean retrieval combines posting lists using AND, OR, and NOT operators to return exact matching documents. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 7, students learn how boolean retrieval model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 87,
+    "url": "https://ir-course.edu/page_84.html",
+    "title": "Text Preprocessing Pipeline - Part 8 (Article #84)",
+    "content": "Text preprocessing includes tokenization, case folding, stop words removal, and Porter stemming to normalize words. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 8, students learn how text preprocessing pipeline improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 88,
+    "url": "https://ir-course.edu/page_91.html",
+    "title": "TF-IDF Weighting Scheme - Part 9 (Article #91)",
+    "content": "TF-IDF assigns higher weights to terms that appear frequently in a document but rarely across the entire corpus. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 9, students learn how tf-idf weighting scheme improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 89,
+    "url": "https://ir-course.edu/page_98.html",
+    "title": "Vector Databases and Semantic Search - Part 9 (Article #98)",
+    "content": "Semantic search uses dense embeddings and cosine similarity to retrieve documents based on meaning rather than exact keywords. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 9, students learn how vector databases and semantic search improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 90,
+    "url": "https://ir-course.edu/page_81.html",
+    "title": "Cosine Similarity Ranking - Part 8 (Article #81)",
+    "content": "Cosine similarity measures the cosine of the angle between a query vector and a document vector in vector space. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 8, students learn how cosine similarity ranking improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 91,
+    "url": "https://ir-course.edu/page_88.html",
+    "title": "Boolean Retrieval Model - Part 8 (Article #88)",
+    "content": "Boolean retrieval combines posting lists using AND, OR, and NOT operators to return exact matching documents. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 8, students learn how boolean retrieval model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 92,
+    "url": "https://ir-course.edu/page_95.html",
+    "title": "Text Preprocessing Pipeline - Part 9 (Article #95)",
+    "content": "Text preprocessing includes tokenization, case folding, stop words removal, and Porter stemming to normalize words. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 9, students learn how text preprocessing pipeline improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 93,
+    "url": "https://ir-course.edu/page_102.html",
+    "title": "TF-IDF Weighting Scheme - Part 10 (Article #102)",
+    "content": "TF-IDF assigns higher weights to terms that appear frequently in a document but rarely across the entire corpus. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 10, students learn how tf-idf weighting scheme improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 94,
+    "url": "https://ir-course.edu/page_109.html",
+    "title": "Vector Databases and Semantic Search - Part 10 (Article #109)",
+    "content": "Semantic search uses dense embeddings and cosine similarity to retrieve documents based on meaning rather than exact keywords. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 10, students learn how vector databases and semantic search improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 95,
+    "url": "https://ir-course.edu/page_92.html",
+    "title": "Cosine Similarity Ranking - Part 9 (Article #92)",
+    "content": "Cosine similarity measures the cosine of the angle between a query vector and a document vector in vector space. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 9, students learn how cosine similarity ranking improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 96,
+    "url": "https://ir-course.edu/page_99.html",
+    "title": "Boolean Retrieval Model - Part 9 (Article #99)",
+    "content": "Boolean retrieval combines posting lists using AND, OR, and NOT operators to return exact matching documents. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 9, students learn how boolean retrieval model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 97,
+    "url": "https://ir-course.edu/page_82.html",
+    "title": "BM25 Probabilistic Model - Part 8 (Article #82)",
+    "content": "Okapi BM25 improves TF-IDF by adding term frequency saturation and document length normalization. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 8, students learn how bm25 probabilistic model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 98,
+    "url": "https://ir-course.edu/page_89.html",
+    "title": "Information Retrieval Basics - Part 9 (Article #89)",
+    "content": "Information retrieval systems find relevant unstructured text documents from large collections using indexing and ranking models. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 9, students learn how information retrieval basics improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 99,
+    "url": "https://ir-course.edu/page_96.html",
+    "title": "Evaluation Metrics MAP and MRR - Part 9 (Article #96)",
+    "content": "Search engines are evaluated using Precision, Recall, Precision at K, Mean Average Precision, and Mean Reciprocal Rank. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 9, students learn how evaluation metrics map and mrr improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 100,
+    "url": "https://ir-course.edu/page_103.html",
+    "title": "Cosine Similarity Ranking - Part 10 (Article #103)",
+    "content": "Cosine similarity measures the cosine of the angle between a query vector and a document vector in vector space. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 10, students learn how cosine similarity ranking improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 101,
+    "url": "https://ir-course.edu/page_110.html",
+    "title": "Boolean Retrieval Model - Part 10 (Article #110)",
+    "content": "Boolean retrieval combines posting lists using AND, OR, and NOT operators to return exact matching documents. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 10, students learn how boolean retrieval model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 102,
+    "url": "https://ir-course.edu/page_93.html",
+    "title": "BM25 Probabilistic Model - Part 9 (Article #93)",
+    "content": "Okapi BM25 improves TF-IDF by adding term frequency saturation and document length normalization. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 9, students learn how bm25 probabilistic model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 103,
+    "url": "https://ir-course.edu/page_100.html",
+    "title": "Information Retrieval Basics - Part 10 (Article #100)",
+    "content": "Information retrieval systems find relevant unstructured text documents from large collections using indexing and ranking models. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 10, students learn how information retrieval basics improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 104,
+    "url": "https://ir-course.edu/page_107.html",
+    "title": "Evaluation Metrics MAP and MRR - Part 10 (Article #107)",
+    "content": "Search engines are evaluated using Precision, Recall, Precision at K, Mean Average Precision, and Mean Reciprocal Rank. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 10, students learn how evaluation metrics map and mrr improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 105,
+    "url": "https://ir-course.edu/page_104.html",
+    "title": "BM25 Probabilistic Model - Part 10 (Article #104)",
+    "content": "Okapi BM25 improves TF-IDF by adding term frequency saturation and document length normalization. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 10, students learn how bm25 probabilistic model improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 106,
+    "url": "https://ir-course.edu/page_94.html",
+    "title": "Web Crawling Architecture - Part 9 (Article #94)",
+    "content": "A web crawler starts from seed URLs, uses a FIFO queue for Breadth-First Search, and parses links from HTML pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 9, students learn how web crawling architecture improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 107,
+    "url": "https://ir-course.edu/page_101.html",
+    "title": "Inverted Index Data Structure - Part 10 (Article #101)",
+    "content": "An inverted index maps every unique term to a posting list of document IDs and term frequencies for fast search. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 10, students learn how inverted index data structure improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 108,
+    "url": "https://ir-course.edu/page_108.html",
+    "title": "PageRank Link Analysis - Part 10 (Article #108)",
+    "content": "PageRank treats hyperlinks as votes of confidence to compute query-independent authority scores for web pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 10, students learn how pagerank link analysis improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 109,
+    "url": "https://ir-course.edu/page_105.html",
+    "title": "Web Crawling Architecture - Part 10 (Article #105)",
+    "content": "A web crawler starts from seed URLs, uses a FIFO queue for Breadth-First Search, and parses links from HTML pages. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 10, students learn how web crawling architecture improves search effectiveness and query response efficiency."
+  },
+  {
+    "doc_id": 110,
+    "url": "https://ir-course.edu/page_106.html",
+    "title": "Text Preprocessing Pipeline - Part 10 (Article #106)",
+    "content": "Text preprocessing includes tokenization, case folding, stop words removal, and Porter stemming to normalize words. This article covers practical algorithms, mathematical formulas, and real search engine architectures in computer science. In lecture 10, students learn how text preprocessing pipeline improves search effectiveness and query response efficiency."
+  }
+]
